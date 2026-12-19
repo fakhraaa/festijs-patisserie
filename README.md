@@ -6,8 +6,8 @@ Trois jours d'ateliers de pâtisserie et de concerts dans une ancienne biscuiter
 
 | Prénom NOM | Identifiant Git | Groupe |
 |---|---|---|
-| Fakhra JAVED | fakhraaa | Créa |
-| Lina EL BARDHDADI | | Créa |
+| Fakhra JAVED | fakhraaa | Créa 1 |
+| Lina EL BARDHDADI | | Créa 1 |
 
 ## Lancer le projet
 
