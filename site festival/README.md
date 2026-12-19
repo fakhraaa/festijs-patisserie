@@ -9,7 +9,11 @@
 
 ### Répartition du travail
 
-_À compléter par le binôme._
+**Fakhra et Lina, ensemble :** choix du thème, idées (dont les jeux), tests du site.
+
+**Fakhra :** création du dépôt GitHub et mise en ligne.
+
+**Prévu d'ici le rendu final :** Lina s'occupe des événements et des textes (`data/`), Fakhra des couleurs et de la mise en page (`css/`). Relecture du JavaScript à deux.
 
 ## Le festival
 
