@@ -4,8 +4,8 @@
 
 | Prénom NOM | Identifiant Git | Groupe |
 |------------|-----------------|--------|
-| Fakhra JAVED | fakhraaa | Créa |
-| Lina EL BARDHDADI | _à compléter_ | Créa |
+| Fakhra JAVED | fakhraaa | Créa 1 |
+| Lina EL BARDHDADI | _à compléter_ | Créa 1 |
 
 ### Répartition du travail
 
