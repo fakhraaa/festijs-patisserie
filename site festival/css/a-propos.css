@@ -1,0 +1,6 @@
+/* Page À propos */
+main h1 { margin-bottom: 1.5rem; max-width: 12em; }
+main h2 { margin: 3.5rem 0 1.25rem; }
+.scenes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 0 2rem; }
+.scenes li { padding: 1.25rem 0; border-top: 6px solid var(--framboise); }
+.scenes h3 { margin-bottom: 0.5rem; }

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programmation du festival Millefeuille</title>
+  <meta name="description" content="Les concerts et ateliers du festival Millefeuille, à filtrer, chercher et trier.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/programmation.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="site-entete">
+    <a class="logo" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"> Millefeuille</a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="programmation.html" aria-current="page">Programmation</a></li>
+        <li><a href="jeu.html">Mini-jeu</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu" class="bande">
+    <h1>Programmation</h1>
+
+    <form class="barre-filtres" role="search">
+      <div class="filtres" role="group" aria-label="Filtrer par jour">
+        <button type="button" data-jour="tout" class="actif" aria-pressed="true">Tout voir</button>
+        <button type="button" data-jour="vendredi" aria-pressed="false">Vendredi</button>
+        <button type="button" data-jour="samedi" aria-pressed="false">Samedi</button>
+        <button type="button" data-jour="dimanche" aria-pressed="false">Dimanche</button>
+      </div>
+      <div class="champ champ-large">
+        <label for="recherche">Chercher un titre ou un artiste</label>
+        <input type="search" id="recherche" autocomplete="off">
+      </div>
+      <div class="champ">
+        <label for="tri">Trier</label>
+        <select id="tri">
+          <option value="">Ordre du programme</option>
+          <option value="nom">Par nom</option>
+          <option value="heure">Par heure</option>
+          <option value="duree">Par durée</option>
+        </select>
+      </div>
+    </form>
+
+    <p id="compteur" aria-live="polite"></p>
+
+    <div class="prog-colonnes">
+      <section aria-labelledby="titre-liste">
+        <h2 id="titre-liste" class="visuellement-cache">Les événements</h2>
+        <!-- Généré par js/programmation.js -->
+        <ul id="programme" class="cartes"></ul>
+      </section>
+
+      <aside class="planning" aria-labelledby="titre-planning">
+        <h2 id="titre-planning">Mon planning</h2>
+        <p id="message-planning" aria-live="polite" tabindex="-1"></p>
+        <ol id="mon-planning"></ol>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-pied">
+    <p>Millefeuille est un festival imaginaire : lieux, dates et artistes sont inventés.</p>
+    <p>Projet Festi'JS, BUT 2 MMI. Fakhra Javed et Lina El Bardhdadi.</p>
+  </footer>
+
+  <script type="module" src="js/programmation.js"></script>
+</body>
+</html>

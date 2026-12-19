@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L'affiche mystère, mini-jeu du festival Millefeuille</title>
+  <meta name="description" content="Devine quel événement se cache derrière l'affiche floue.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/jeu.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="site-entete">
+    <a class="logo" href="index.html"><img src="assets/logo.svg" alt="" width="36" height="36"> Millefeuille</a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="programmation.html">Programmation</a></li>
+        <li><a href="jeu.html" aria-current="page">Mini-jeu</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenu" class="bande jeu">
+    <div class="jeu-cadre">
+      <img id="affiche" src="assets/affiches/8.svg" alt="Affiche floutée à deviner" width="400" height="300">
+    </div>
+    <div class="jeu-texte">
+      <h1>L'affiche mystère</h1>
+      <p>Trouver du premier coup rapporte 4 points. Chaque erreur dissipe un peu le flou et coûte un point.</p>
+      <p id="message" class="message" aria-live="polite"></p>
+      <div id="choix" class="choix" role="group" aria-label="Réponses possibles"></div>
+      <button type="button" id="suivante" class="bouton" hidden>Affiche suivante</button>
+      <p class="score">Score : <strong id="score">0</strong></p>
+    </div>
+  </main>
+
+  <footer class="site-pied">
+    <p>Millefeuille est un festival imaginaire : lieux, dates et artistes sont inventés.</p>
+    <p>Projet Festi'JS, BUT 2 MMI. Fakhra Javed et Lina El Bardhdadi.</p>
+  </footer>
+
+  <script type="module" src="js/jeu.js"></script>
+</body>
+</html>
